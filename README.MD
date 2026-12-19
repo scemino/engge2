@@ -6,6 +6,8 @@
 
 `engge2` is an adventure game engine able to run `Thimbleweed Park`.
 
+:warning: This project is not supported anymore, but no worries it's part of [ScummVM](https://www.scummvm.org/) :warning:
+
 It's an open source remake of `Thimbleweed Park`'s engine.
 
 It's still a project in active development, and there are a lot of issues, don't hesitate to contribute or to fill out a [bug report](https://github.com/scemino/engge2/issues/new/choose).
